@@ -1,0 +1,11 @@
+{
+	"name": "ls_AzureKeyVault1",
+	"properties": {
+		"description": "Linked service to connect Azure key Vault",
+		"annotations": [],
+		"type": "AzureKeyVault",
+		"typeProperties": {
+			"baseUrl": "https://caresynckeyvlt11.vault.azure.net/"
+		}
+	}
+}
