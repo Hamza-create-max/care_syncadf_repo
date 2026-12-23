@@ -73,7 +73,7 @@
 		"parameters": {
 			"source_system": {
 				"type": "string",
-				"defaultValue": "postgres"
+				"defaultValue": "neon_postgres"
 			}
 		},
 		"variables": {
