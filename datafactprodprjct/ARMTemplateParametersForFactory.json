@@ -5,6 +5,18 @@
 		"factoryName": {
 			"value": "datafactprodprjct"
 		},
+		"AzureSqlDatabase1_password": {
+			"value": ""
+		},
+		"AzureSqlDatabase1_properties_typeProperties_server": {
+			"value": "care-sync-server1.database.windows.net"
+		},
+		"AzureSqlDatabase1_properties_typeProperties_database": {
+			"value": "sql-db-caresync"
+		},
+		"AzureSqlDatabase1_properties_typeProperties_userName": {
+			"value": "Hamza"
+		},
 		"ls_AzureKeyVault1_properties_typeProperties_baseUrl": {
 			"value": "https://caresynckeyvlt11.vault.azure.net/"
 		},
