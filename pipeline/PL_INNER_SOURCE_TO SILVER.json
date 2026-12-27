@@ -86,7 +86,8 @@
 					"sink": {
 						"type": "ParquetSink",
 						"storeSettings": {
-							"type": "AzureBlobFSWriteSettings"
+							"type": "AzureBlobFSWriteSettings",
+							"copyBehavior": "PreserveHierarchy"
 						},
 						"formatSettings": {
 							"type": "ParquetWriteSettings"
@@ -113,9 +114,9 @@
 						"referenceName": "ds_adls_parque",
 						"type": "DatasetReference",
 						"parameters": {
-							"container": "Landing",
+							"container": "landing",
 							"folder": {
-								"value": "@concat(   \nactivity('Read_Table_details').output.firstRow.source_systems ,\n'/' ,\nactivity('Read_Table_details').output.firstRow.table_name ,\n'/' ,\nactivity('Read_Table_details').output.firstRow.source_systems , '/' ,\nvariables('start_time')\n\n)",
+								"value": "@concat(\n    activity('Read_Table_details').output.firstRow.source_system,\n    '/',\n    activity('Read_Table_details').output.firstRow.source_table_name,\n    '/',\n    variables('start_time')\n)",
 								"type": "Expression"
 							}
 						}
